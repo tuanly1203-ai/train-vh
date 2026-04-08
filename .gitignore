@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Data (too large for git)
+data/raw/
+data/*.jsonl
+data/*.faiss
+data/*.npy
+data/*.json
+!data/.gitkeep
+
+# Model checkpoints (too large)
+checkpoints/sft/*
+checkpoints/orpo/*
+!checkpoints/sft/.gitkeep
+!checkpoints/orpo/.gitkeep
+
+# Evaluation outputs
+evaluation/*.json
+evaluation/*.md
+
+# Logs
+logs/*.jsonl
+logs/*.json
+
+# Environment
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
